@@ -1,0 +1,8 @@
+numpy
+matplotlib
+imageio
+openai
+
+# For statistical tests in the assignment (Step 4 of TASK.md):
+scipy
+
